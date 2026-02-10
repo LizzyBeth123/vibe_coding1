@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lizzy Beth — Frontend Developer</title>
+<meta name="description" content="Frontend Developer who loves turning ideas into cute, creative, and user-friendly web experiences." />
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --background: hsl(340, 40%, 97%);
+    --foreground: hsl(340, 30%, 25%);
+    --primary: hsl(340, 60%, 72%);
+    --primary-fg: hsl(0, 0%, 100%);
+    --muted-fg: hsl(340, 20%, 45%);
+    --peach: hsl(25, 80%, 88%);
+    --lavender: hsl(270, 50%, 88%);
+    --pink-soft: hsl(340, 55%, 90%);
+  }
+  body {
+    font-family: 'Quicksand', sans-serif;
+    background: var(--background);
+    color: var(--foreground);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+  }
+  h1 { font-family: 'Pacifico', cursive; }
+  .wrapper {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+  /* Gradient orbs */
+  .orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(48px);
+    pointer-events: none;
+  }
+  .orb-1 { top: -10%; right: -5%; width: 18rem; height: 18rem; background: var(--lavender); opacity: 0.3; }
+  .orb-2 { bottom: -10%; left: -5%; width: 20rem; height: 20rem; background: var(--peach); opacity: 0.3; }
+  .orb-3 { top: 40%; left: 50%; transform: translateX(-50%); width: 24rem; height: 24rem; background: var(--pink-soft); opacity: 0.2; }
+  /* Floating decorations */
+  .floral {
+    position: absolute;
+    font-size: 2rem;
+    opacity: 0.5;
+    pointer-events: none;
+    user-select: none;
+    animation: float 6s ease-in-out infinite;
+  }
+  @media (min-width: 768px) { .floral { font-size: 2.5rem; } }
+  .sparkle {
+    position: absolute;
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    opacity: 0.6;
+    background: radial-gradient(circle, hsla(340, 60%, 72%, 0.5), transparent);
+    animation: shimmer 3s ease-in-out infinite;
+  }
+  /* Main content */
+  .content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    max-width: 36rem;
+    margin: 0 auto;
+  }
+  .flower-icon { font-size: 3rem; margin-bottom: 1.5rem; }
+  h1 {
+    font-size: 3rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+    filter: drop-shadow(0 1px 1px rgba(0,0,0,0.05));
+  }
+  @media (min-width: 768px) { h1 { font-size: 3.75rem; } }
+  .subtitle {
+    font-size: 1.125rem;
+    color: var(--muted-fg);
+    line-height: 1.7;
+    margin-bottom: 2.5rem;
+    font-weight: 500;
+    padding: 0 0.5rem;
+  }
+  @media (min-width: 768px) { .subtitle { font-size: 1.25rem; } }
+  .btn {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--primary-fg);
+    padding: 0.875rem 2rem;
+    border-radius: 9999px;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 10px 15px -3px hsla(340, 60%, 72%, 0.25);
+    transition: all 0.3s ease;
+  }
+  .btn:hover {
+    box-shadow: 0 20px 25px -5px hsla(340, 60%, 72%, 0.35);
+    transform: scale(1.05) translateY(-2px);
+  }
+  .btn:active { transform: scale(1); }
+  .divider {
+    margin-top: 3rem;
+    color: var(--muted-fg);
+    font-size: 0.875rem;
+    letter-spacing: 0.05em;
+    opacity: 0.7;
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-15px) rotate(5deg); }
+  }
+  @keyframes shimmer {
+    0% { opacity: 0.3; transform: scale(0.8); }
+    50% { opacity: 1; transform: scale(1.2); }
+    100% { opacity: 0.3; transform: scale(0.8); }
+  }
+</style>
+</head>
+<body>
+  <div class="wrapper">
+    <!-- Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <!-- Florals -->
+    <span class="floral" style="top:10%;left:8%">🌸</span>
+    <span class="floral" style="top:20%;right:12%;animation-delay:1s">🌷</span>
+    <span class="floral" style="bottom:15%;left:15%;animation-delay:2s">🌺</span>
+    <span class="floral" style="bottom:25%;right:10%;animation-delay:3s">✿</span>
+    <span class="floral" style="top:50%;left:5%;animation-delay:4s;font-size:1.25rem">🦋</span>
+    <span class="floral" style="top:8%;right:30%;animation-delay:2.5s;font-size:1.125rem">✨</span>
+    <span class="floral" style="bottom:10%;right:35%;animation-delay:1.5s;font-size:1.125rem">💮</span>
+    <!-- Sparkles -->
+    <span class="sparkle" style="top:30%;left:25%"></span>
+    <span class="sparkle" style="top:15%;right:20%"></span>
+    <span class="sparkle" style="bottom:30%;left:40%"></span>
+    <span class="sparkle" style="top:60%;right:25%"></span>
+    <!-- Content -->
+    <main class="content">
+      <div class="flower-icon">🌼</div>
+      <h1>Lizzy Beth</h1>
+      <p class="subtitle">Frontend Developer who loves turning ideas into cute, creative, and user-friendly web experiences.</p>
+      <a href="#projects" class="btn">View My Projects ✨</a>
+      <div class="divider">─ ✾ ─</div>
+    </main>
+  </div>
+</body>
+</html>
